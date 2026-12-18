@@ -684,7 +684,7 @@ def get_ocean_zone(depth_m):
 # ==============================================================================
 with st.sidebar:
     st.title("🤿 KRILLION DIVE")
-    st.caption("Algebra 1: Intro to Functions (HW #11)")
+    st.caption("Algebra 1: Intro to Functions")
 
     chosen_v = st.selectbox(
         "🎮 Choose Game Version (4 Editions):",
@@ -723,7 +723,7 @@ stages = GAME_VERSIONS[st.session_state.kd_version]
 total_stages = len(stages)
 s_idx = st.session_state.kd_stage_idx
 
-st.title(f"🤿 KRILLION: {st.session_state.kd_version}")
+st.title(f"🤿 KRILLION: Algebra 1")
 
 h1, h2, h3, h4 = st.columns(4)
 h1.metric("⚓ Current Depth", f"{st.session_state.kd_depth:,} m", get_ocean_zone(st.session_state.kd_depth))
